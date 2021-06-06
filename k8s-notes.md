@@ -11,9 +11,9 @@ The connection to the server localhost:8080 was refused - did you specify the ri
 
 - after restarting Ubuntu
 - fix:
-sudo -i 
-swapoff -a 
-exit
+sudo -i   
+swapoff -a   
+exit  
 - OPTIONAL: to check that it works: strace -eopenat kubectl version
 ***
 
