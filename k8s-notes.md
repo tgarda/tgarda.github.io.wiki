@@ -10,7 +10,7 @@ The connection to the server localhost:8080 was refused - did you specify the ri
 - error on a workernode
 
 - after restarting Ubuntu
-- fix:
+- fix:<br/>
 sudo -i   
 swapoff -a   
 exit  
